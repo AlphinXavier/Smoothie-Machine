@@ -42,3 +42,23 @@ document.getElementById('smoothieForm').addEventListener('submit', function(even
   let fruits = [];
   let extras = [];
   let total = 0;
+
+  // base size cost
+  if (size === 'Small') total += 4;
+  else if (size === 'Medium') total += 5.5;
+  else if (size === 'Large') total += 7;
+
+  // loop through selected checkboxes
+  checkedItems.forEach(item => {
+    let name = item.value;
+    let price = parseFloat(item.dataset.price);
+
+    // basic sorting 
+    if (["Banana", "Strawberry", "Mango", "Blueberry", "Pineapple"].includes(name)) {
+      fruits.push(name);
+    } else {
+      extras.push(name);
+    }
+
+    total += price;
+  });
