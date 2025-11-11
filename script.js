@@ -61,3 +61,9 @@ document.getElementById('smoothieForm').addEventListener('submit', function(even
     total += price;
   });
 
+// create new smoothie object
+  let mySmoothie = new Smoothie(size, base, fruits, sweetener, extras, total);
+
+  // display it in HTML
+  document.getElementById('orderResult').innerHTML = mySmoothie.describe();
+});
