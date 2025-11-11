@@ -25,3 +25,8 @@ class Smoothie {
     `;
   }
 }
+
+// form submit function
+document.getElementById('smoothieForm').addEventListener('submit', function(event) {
+  event.preventDefault(); // stop the page from refreshing
+});
