@@ -30,3 +30,15 @@ class Smoothie {
 document.getElementById('smoothieForm').addEventListener('submit', function(event) {
   event.preventDefault(); // stop the page from refreshing
 });
+
+  // grabbing user selections
+  let size = document.getElementById('size').value;
+  let base = document.getElementById('base').value;
+  let sweetener = document.getElementById('sweetener').value;
+
+  // get all checkboxes
+  let checkedItems = document.querySelectorAll('input[type="checkbox"]:checked');
+  
+  let fruits = [];
+  let extras = [];
+  let total = 0;
