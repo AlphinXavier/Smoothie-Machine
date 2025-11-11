@@ -1,0 +1,71 @@
+<!-- 
+  Smoothie Order Form
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smoothie Order Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🥤 Build Your Own Smoothie</h1>
+    <p>Choose your favorite ingredients and place your order!</p>
+
+    <!-- smoothie order form -->
+    <form id="smoothieForm">
+
+      <label for="size">Choose Size:</label>
+      <select id="size" required>
+        <option value="">-- Select a Size --</option>
+        <option value="Small">Small ($4)</option>
+        <option value="Medium">Medium ($5.50)</option>
+        <option value="Large">Large ($7)</option>
+      </select>
+
+      <label for="base">Choose Base:</label>
+      <select id="base" required>
+        <option value="">-- Select a Base --</option>
+        <option value="Milk">Milk</option>
+        <option value="Almond Milk">Almond Milk</option>
+        <option value="Soy Milk">Soy Milk</option>
+        <option value="Coconut Water">Coconut Water</option>
+      </select>
+
+      <label>Pick Your Fruits:</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox" value="Banana" data-price="0.5"> Banana</label>
+        <label><input type="checkbox" value="Strawberry" data-price="0.75"> Strawberry</label>
+        <label><input type="checkbox" value="Mango" data-price="1"> Mango</label>
+        <label><input type="checkbox" value="Blueberry" data-price="1"> Blueberry</label>
+        <label><input type="checkbox" value="Pineapple" data-price="0.75"> Pineapple</label>
+      </div>
+
+      <label for="sweetener">Sweetener (optional):</label>
+      <select id="sweetener">
+        <option value="None">None</option>
+        <option value="Honey">Honey</option>
+        <option value="Sugar">Sugar</option>
+        <option value="Stevia">Stevia</option>
+      </select>
+
+      <label>Add-ons:</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox" value="Protein Powder" data-price="1.5"> Protein Powder</label>
+        <label><input type="checkbox" value="Chia Seeds" data-price="1"> Chia Seeds</label>
+        <label><input type="checkbox" value="Peanut Butter" data-price="1"> Peanut Butter</label>
+      </div>
+
+      <button type="submit">Order My Smoothie</button>
+    </form>
+
+    <div id="orderResult"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
